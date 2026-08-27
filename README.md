@@ -5,6 +5,8 @@ This repository contains Programming Assignment 1 for the course "ADVANCED COMPU
 Programming Assignment 1 has 3 python problems related to Module 1: Base Computing with Python.
 # A. Word Rotation Problem
 Create a function named `rotate_word()` that accepts a non-empty string. Move the first character of the string to the end while keeping all remaining characters in their original order. Preserve the capitalization of every character. 
+
+The function named `rotate_word()` was created using indexing and slicing. An extra example was included using the phrase "Super Califragalisticexpialidocious".
 ```python
 def rotate_word(word):
     return word[1::1] + word[0]
@@ -22,6 +24,8 @@ Create a function named `make_username()` that accepts two strings: `first_name`
 2. remove all spaces from the first name; 
 3. remove all spaces from the last name; and 
 4. join the processed first and last names using one period (.). 
+
+The function named `make_username` was created using the operations `.lower()` and `.replace()` to make every letter in the name lowercase and delete all spaces respectively. 
 ```python
 def make_username(first_name, last_name):
     f = first_name.lower().replace(" ", "")
@@ -35,6 +39,7 @@ print (make_username("Ana Maria", "De Leon"))
 
 # C. Bookend Swap Problem
 Create a function named `swap_bookends()` that accepts a list containing at least two elements. Unpack the list into three variables: `first` – the first element; `middle` – a list containing everything between the first and last elements; and `last` – the last element.
+
 ```python
 def swap_bookends(items): 
     first, *middle, last = items
