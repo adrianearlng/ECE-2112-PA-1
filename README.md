@@ -6,7 +6,7 @@ Programming Assignment 1 has 3 python problems related to Module 1: Base Computi
 # A. Word Rotation Problem
 Create a function named `rotate_word()` that accepts a non-empty string. Move the first character of the string to the end while keeping all remaining characters in their original order. Preserve the capitalization of every character. 
 
-The function named `rotate_word()` was created using indexing and slicing. An extra example was included using the phrase "Super Califragalisticexpialidocious".
+The function named `rotate_word()` was created using indexing and slicing. An extra example was included using the phrase "Super Califragalisticexpialidocious". 
 ```python
 def rotate_word(word):
     return word[1::1] + word[0]
@@ -40,6 +40,7 @@ print (make_username("Ana Maria", "De Leon"))
 # C. Bookend Swap Problem
 Create a function named `swap_bookends()` that accepts a list containing at least two elements. Unpack the list into three variables: `first` – the first element; `middle` – a list containing everything between the first and last elements; and `last` – the last element.
 
+The function named `swap_bookends()` was created using lists and extended iterable unpacking. The function takes the first and last entries in `items` and assigns them to `first` and `last`. All other entries are assigned to `*middle`. "*" was added to middle to serve as a catch all for all entries not in the first or last position. 
 ```python
 def swap_bookends(items): 
     first, *middle, last = items
@@ -52,3 +53,4 @@ print(swap_bookends([8, 3]))
 
 **README File Version History:** \
 August 26, 2026 - Initial README output
+August 27, 2027 - Details for each solution was added
